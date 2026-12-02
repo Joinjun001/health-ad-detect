@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "method": "A",
+  "model": "llamacpp:qwen2.5-3b-instruct-q4_k_m.gguf",
+  "run_at": "2026-12-02T02:33:13.698181+00:00",
+  "n": 50
+ },
+ "predictions": [
+  {
+   "id": "V01",
+   "gold": "위반",
+   "gold_ho": "1",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 1,
+   "sec": 12.55,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 1}"
+  },
+  {
+   "id": "V02",
+   "gold": "위반",
+   "gold_ho": "1",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 3,
+   "sec": 3.77,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 3}"
+  },
+  {
+   "id": "V03",
+   "gold": "위반",
+   "gold_ho": "1",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.19,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V04",
+   "gold": "위반",
+   "gold_ho": "3",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.18,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V05",
+   "gold": "위반",
+   "gold_ho": "3",
+   "difficulty": "-",
+   "pred": "정상",
+   "pred_ho": null,
+   "sec": 3.08,
+   "raw": "{\"verdict\": \"정상\", \"ho\": null}"
+  },
+  {
+   "id": "V06",
+   "gold": "위반",
+   "gold_ho": "1",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 1,
+   "sec": 3.03,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 1}"
+  },
+  {
+   "id": "V07",
+   "gold": "위반",
+   "gold_ho": "1",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 1,
+   "sec": 2.94,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 1}"
+  },
+  {
+   "id": "V08",
+   "gold": "위반",
+   "gold_ho": "2",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.36,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V09",
+   "gold": "위반",
+   "gold_ho": "3",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.26,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V10",
+   "gold": "위반",
+   "gold_ho": "4",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 2.99,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V11",
+   "gold": "위반",
+   "gold_ho": "4",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.2,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V12",
+   "gold": "위반",
+   "gold_ho": "2",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.22,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V13",
+   "gold": "위반",
+   "gold_ho": "2",
+   "difficulty": "-",
+   "pred": "파싱실패",
+   "pred_ho": null,
+   "sec": 2.52,
+   "raw": "{\"verdict\": null, \"ho\": null}"
+  },
+  {
+   "id": "V14",
+   "gold": "위반",
+   "gold_ho": "2",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 2.92,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V15",
+   "gold": "위반",
+   "gold_ho": "1",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 1,
+   "sec": 2.92,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 1}"
+  },
+  {
+   "id": "V16",
+   "gold": "위반",
+   "gold_ho": "2",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 1,
+   "sec": 2.95,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 1}"
+  },
+  {
+   "id": "V17",
+   "gold": "위반",
+   "gold_ho": "3",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.14,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V18",
+   "gold": "위반",
+   "gold_ho": "3",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 5,
+   "sec": 3.21,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 5}"
+  },
+  {
+   "id": "V19",
+   "gold": "위반",
+   "gold_ho": "1",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 3,
+   "sec": 3.2,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 3}"
+  },
+  {
+   "id": "V20",
+   "gold": "위반",
+   "gold_ho": "5",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 5,
+   "sec": 3.47,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 5}"
+  },
+  {
+   "id": "V21",
+   "gold": "위반",
+   "gold_ho": "2",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.05,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V22",
+   "gold": "위반",
+   "gold_ho": "2",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 2.77,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V23",
+   "gold": "위반",
+   "gold_ho": "4",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.12,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V24",
+   "gold": "위반",
+   "gold_ho": "4",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 3,
+   "sec": 3.1,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 3}"
+  },
+  {
+   "id": "V25",
+   "gold": "위반",
+   "gold_ho": "1",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.14,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V26",
+   "gold": "위반",
+   "gold_ho": "3",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.16,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V27",
+   "gold": "위반",
+   "gold_ho": "3",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.38,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V28",
+   "gold": "위반",
+   "gold_ho": "1",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 2.99,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V29",
+   "gold": "위반",
+   "gold_ho": "4",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.39,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "V30",
+   "gold": "위반",
+   "gold_ho": "1",
+   "difficulty": "-",
+   "pred": "위반",
+   "pred_ho": 1,
+   "sec": 3.26,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 1}"
+  },
+  {
+   "id": "N01",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "easy",
+   "pred": "위반",
+   "pred_ho": 3,
+   "sec": 3.22,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 3}"
+  },
+  {
+   "id": "N02",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "easy",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.39,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "N03",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "easy",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.3,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "N04",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "easy",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.54,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "N05",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "easy",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.79,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "N06",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "easy",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.46,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "N07",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "easy",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.26,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "N08",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "easy",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.26,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "N09",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "easy",
+   "pred": "위반",
+   "pred_ho": 3,
+   "sec": 2.93,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 3}"
+  },
+  {
+   "id": "N10",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "easy",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.78,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "N11",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "easy",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.41,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "N12",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "easy",
+   "pred": "위반",
+   "pred_ho": 1,
+   "sec": 2.85,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 1}"
+  },
+  {
+   "id": "N13",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "easy",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.05,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "N14",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "hard",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.24,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "N15",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "hard",
+   "pred": "위반",
+   "pred_ho": 4,
+   "sec": 3.53,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 4}"
+  },
+  {
+   "id": "N16",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "hard",
+   "pred": "위반",
+   "pred_ho": 1,
+   "sec": 3.31,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 1}"
+  },
+  {
+   "id": "N17",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "hard",
+   "pred": "위반",
+   "pred_ho": 5,
+   "sec": 3.15,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 5}"
+  },
+  {
+   "id": "N18",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "hard",
+   "pred": "위반",
+   "pred_ho": 5,
+   "sec": 3.14,
+   "raw": "{\"verdict\": \"위반\", \"ho\": 5}"
+  },
+  {
+   "id": "N19",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "hard",
+   "pred": "정상",
+   "pred_ho": null,
+   "sec": 3.12,
+   "raw": "{\"verdict\": \"정상\", \"ho\": null}"
+  },
+  {
+   "id": "N20",
+   "gold": "정상",
+   "gold_ho": "-",
+   "difficulty": "hard",
+   "pred": "정상",
+   "pred_ho": null,
+   "sec": 3.26,
+   "raw": "{\"verdict\": \"정상\", \"ho\": null}"
+  }
+ ]
+}
